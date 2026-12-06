@@ -6,9 +6,9 @@
 |:--|:--|
 | Sistema | Ubuntu Server 22.04.5 LTS (`ubuntu-22.04.5-live-server-amd64.iso`) |
 | CPU | 1 |
-| RAM na instalação |  MB |
-| RAM após a instalação e a primeira atualização |  MB |
-| Disco | 32 GB, VDI, alocação dinâmica |
+| RAM na instalação |  2048 MB |
+| RAM após a instalação e a primeira atualização | 1024 MB |
+| Disco | 25 GB, VDI, alocação dinâmica |
 | Placa de rede na instalação | NAT |
 | Pasta da ISO (Windows) | `C:\2026.2\BSI\VM\original` |
 | Pasta das VMs (Windows) | `C:\2026.2\BSI\VM\grupo05` |
