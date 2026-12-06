@@ -50,7 +50,7 @@ Resultado esperado na VM1 do PC1: `192.168.26.81/28` em `enp0s3` e rota `192.168
 sudo cat /etc/netplan/*.yaml
 ```
 
-[IP da g5-pc1-vm1](imagens/pc1-vm1-netplan.png)
+![IP da g5-pc1-vm1](imagens/pc1-vm1-netplan.png)
 *Saída obtida em g5-pc1-vm1*
 
 ![IP da g5-pc1-vm2](imagens/pc1-vm2-netplan.png)
