@@ -23,6 +23,8 @@ for u in sarah.amorim pedro.rocha arlan.montilares thiago.luiz; do
 done
 ```
 
+Esse bloco é um laço de repetição for em Shell Script que automatiza a criação de contas de usuários no Linux. Ele percorre a lista com os nomes dos quatro integrantes, criando cada usuário com seu respectivo diretório pessoal (```-m```), definindo o interpretador padrão como ```/bin/bash``` (```-s```) e solicitando a definição da senha (```passwd```) para cada conta. No projeto, isso garante que todos os membros da equipe tenham acesso individual padronizado e autenticado via SSH nas oito máquinas virtuais, cumprindo um dos requisitos verificados pelo script de validação.
+
 ## 3. Verificação
 
 ```bash
@@ -32,16 +34,16 @@ ls -l /home
 Saída obtida:
 
 ![Usuários do pc1-vm1](imagens/pc1-vm1-usuarios.png)
-*g5-pc1-vm1*
+- *g5-pc1-vm1*
 
 ![Usuários do pc1-vm2](imagens/pc1-vm2-usuarios.png)
-*g5-pc1-vm2*
+- *g5-pc1-vm2*
 
 ![Usuários do pc2-vm1](imagens/pc2-vm1-usuarios.png)
-*g5-pc2-vm1*
+- *g5-pc2-vm1*
 
 ![Usuários do pc2-vm2](imagens/pc2-vm2-usuarios.png)
-*g5-pc2-vm2*
+- *g5-pc2-vm2*
 
 
 ## 4. VMs onde foi feito
