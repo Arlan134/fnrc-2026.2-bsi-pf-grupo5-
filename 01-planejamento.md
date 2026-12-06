@@ -71,11 +71,15 @@ O Grupo X usa a sub-rede `192.168.26.(16 × X)/28`. Para X = 5: 16 × 5 = 80.
 192.168.26.88    g5-pc4-vm2.grupo5.bsi-26-2.maceio.lab    g5-pc4-vm2
 ```
 
+O arquivo `/etc/hosts` funciona como uma agenda local de nomes: cada linha liga um IP ao FQDN e ao apelido da VM, e o sistema consulta essa agenda antes de qualquer DNS. Como a rede não tem servidor DNS, colar o mesmo bloco nas 8 VMs é o que permite que todas se encontrem pelo nome.
+
 Em cada VM, a linha `127.0.1.1` aponta para a própria máquina. Exemplo na VM1:
 
 ```text
 127.0.1.1    g5-pc1-vm1.grupo5.bsi-26-2.maceio.lab    g5-pc1-vm1
 ```
+
+O endereço `127.0.1.1` é um endereço de loopback, ou seja, aponta para a própria VM, e essa linha faz com que ela resolva o seu próprio nome sem sair para a rede. Por isso ela é a única parte que muda de uma VM para outra: cada uma usa o seu próprio hostname.
 
 ## 6. Netplan (modelo)
 
@@ -94,6 +98,8 @@ network:
 
 A rede não tem gateway, por isso não há `routes` nem `nameservers`.
 
+Esse arquivo YAML diz ao Netplan como configurar a placa de rede: `renderer: networkd` escolhe o serviço que aplica a configuração, `enp0s3` é a interface da VM, `dhcp4: false` desliga a configuração automática de IP, e `addresses` define o IP fixo com a máscara `/28`. Depois de salvar o arquivo, o comando `sudo netplan apply` faz a configuração valer.
+
 ## 7. Usuários
 
 Criados da mesma forma nas 8 VMs:
@@ -104,6 +110,8 @@ for u in sarah.amorim pedro.rocha thiago.luiz arlan.montilares; do
   sudo passwd "$u"
 done
 ```
+
+O `for` percorre a lista de usuários do grupo e, para cada um, o `useradd` cria a conta, com `-m` para criar a pasta pessoal em `/home` e `-s /bin/bash` para definir o Bash como terminal padrão. Em seguida, o `passwd` pede para você digitar a senha do usuário, e o `sudo` dá a permissão de administrador necessária para os dois comandos.
 
 ## 8. Topologia
 

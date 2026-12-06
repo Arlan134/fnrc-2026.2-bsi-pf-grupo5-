@@ -10,6 +10,8 @@ ping -c 3 g5-pc2-vm1
 ping -c 3 g5-pc2-vm1.grupo5.bsi-26-2.maceio.lab
 ```
 
+O comando `ping` envia pacotes ICMP ao destino para verificar se ele responde na rede, e a opção `-c 3` limita o teste a três pacotes em vez de rodar indefinidamente. Testar o mesmo destino por IP, apelido e FQDN mostra, de uma só vez, se a rede está funcionando e se a resolução de nomes está correta.
+
 Para testar todas de uma vez, em cada VM (a tentativa para a própria VM pode ser ignorada):
 
 ```bash
@@ -20,6 +22,8 @@ for h in g5-pc1-vm1 g5-pc1-vm2 g5-pc2-vm1 g5-pc2-vm2 g5-pc3-vm1 g5-pc3-vm2 g5-pc
   ping -c 3 "$h.grupo5.bsi-26-2.maceio.lab"
 done
 ```
+
+O `for` repete o `ping` para cada item da lista: no primeiro laço, a variável `n` assume os finais de IP de 81 a 88, e no segundo, `h` percorre os apelidos das VMs, testando também o FQDN montado com `"$h.grupo5.bsi-26-2.maceio.lab"`. Assim você evita digitar 24 comandos à mão.
 
 Saída obtida em g5-pc1-vm1:
 
@@ -49,6 +53,8 @@ w            # mostra a sessão aberta e o IP de origem
 exit
 ```
 
+O `ssh usuario@destino` abre uma sessão de terminal segura na outra VM usando o seu usuário, o que confirma que o serviço SSH e a autenticação estão funcionando entre PCs diferentes. Já dentro da sessão remota, `hostname` mostra o nome da máquina em que você realmente está, `w` lista quem está logado e de qual IP veio a conexão, e `exit` encerra a sessão e devolve você à VM de origem.
+
 | Usuário | Origem | Destino | Resultado |
 |:--|:--|:--|:--:|
 | sarah.amorim | g5-pc1-vm1 | g5-pc3-vm2 | [ ] |
@@ -66,6 +72,8 @@ Saída obtida:
 getent hosts g5-pc4-vm2
 ```
 
+O `getent hosts` consulta o nome pelo mesmo caminho que o sistema usa de verdade (arquivo `/etc/hosts`, DNS etc.) e devolve o IP associado ao apelido. Se ele retornar o endereço esperado, a resolução de nomes está correta, sem depender de o `ping` ou o `ssh` estarem funcionando.
+
 Saída obtida:
 
 <!--![Resolução de nomes](imagens/g5-pc1-vm1_getent_hosts.png)-->
@@ -77,6 +85,8 @@ Em cada VM, editada a seção *CONFIGURAÇÃO DO GRUPO* do `validacao-pf.sh` (gr
 ```bash
 sudo bash validacao-pf.sh | tee validacao-$(hostname -s).txt
 ```
+
+O `sudo bash` executa o script com privilégios de administrador, necessários para verificar serviços e configurações do sistema. O `| tee` mostra a saída na tela e, ao mesmo tempo, grava uma cópia em arquivo, e o `$(hostname -s)` insere o nome curto da VM no nome do arquivo (por exemplo, `validacao-g5-pc1-vm1.txt`), deixando cada relatório identificado.
 
 Resultado esperado: nenhum item com **FALHOU**:
 
