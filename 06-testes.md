@@ -78,7 +78,7 @@ Em cada VM, editada a seção *CONFIGURAÇÃO DO GRUPO* do `validacao-pf.sh` (gr
 sudo bash validacao-pf.sh | tee validacao-$(hostname -s).txt
 ```
 
-Resultado esperado: nenhum item com **FALHOU**. As 8 saídas estão em [validacao/](validacao/):
+Resultado esperado: nenhum item com **FALHOU**:
 
 | VM | Arquivo | Sem FALHOU |
 |:--|:--|:--:|

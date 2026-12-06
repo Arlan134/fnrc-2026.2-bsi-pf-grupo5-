@@ -44,8 +44,6 @@ ip -4 addr show enp0s3
 ip route
 ```
 
-Resultado esperado na VM1 do PC1: `192.168.26.81/28` em `enp0s3` e rota `192.168.26.80/28 dev enp0s3`.
-
 ```bash
 sudo cat /etc/netplan/*.yaml
 ```

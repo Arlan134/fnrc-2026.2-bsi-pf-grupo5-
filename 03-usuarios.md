@@ -26,7 +26,6 @@ done
 ## 3. Verificação
 
 ```bash
-getent passwd sarah.amorim pedro.rocha thiago.luiz arlan.montilares
 ls -l /home
 ```
 

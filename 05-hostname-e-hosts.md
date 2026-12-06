@@ -53,7 +53,6 @@ Em cada VM, a linha `127.0.1.1` aponta para o nome da própria máquina. Exemplo
 
 ```bash
 cat /etc/hosts
-getent hosts g5-pc4-vm2
 ```
 
 Saída obtida:
