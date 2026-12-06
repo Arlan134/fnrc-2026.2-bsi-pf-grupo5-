@@ -31,6 +31,8 @@ Esse bloco é um laço de repetição for em Shell Script que automatiza a cria�
 ls -l /home
 ```
 
+O comando ls -l /home é um utilitário nativo do Linux que lista o conteúdo de diretórios em formato detalhado (long listing). Ele exibe as pastas pessoais criadas dentro de /home, mostrando suas permissões, proprietários e grupos associados. No projeto, ele confirma visualmente se os diretórios pessoais dos quatro integrantes foram gerados corretamente e pertencem a cada respectivo usuário, atendendo aos critérios checados pelo script de validação.
+
 Saída obtida:
 
 ![Usuários do pc1-vm1](imagens/pc1-vm1-usuarios.png)
