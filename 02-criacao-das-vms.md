@@ -52,16 +52,16 @@ ifconfig --version && traceroute --version
 ```
 Saída obtida:
 
-![net-tools traceroute do pc1-vm1](imagens/pc1-vm1-treceroute.png)
+![net-tools traceroute do pc1-vm1](../imagens/pc1-vm1-traceroute.png)
 *g5-pc1-vm1*
 
-![net-tools traceroute do pc1-vm2](imagens/pc1-vm2-treceroute.png)
+![net-tools traceroute do pc1-vm2](imagens/pc1-vm2-traceroute.png)
 *g5-pc1-vm2*
 
-![net-tools traceroute do pc2-vm1](imagens/pc2-vm1-treceroute.png)
+![net-tools traceroute do pc2-vm1](imagens/pc2-vm1-traceroute.png)
 *g5-pc2-vm1*
 
-![net-tools traceroute do pc2-vm2](imagens/pc2-vm2-treceroute.png)
+![net-tools traceroute do pc2-vm2](imagens/pc2-vm2-traceroute.png)
 *g5-pc2-vm2*
 
 
