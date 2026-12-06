@@ -45,11 +45,15 @@ Seguindo o Roteiro 01, com estes ajustes:
 sudo apt update
 sudo apt install -y net-tools traceroute
 ```
+Esse conjunto de comandos pertence ao gerenciador de pacotes APT (*Advanced Package Tool*) do Ubuntu Server. Ele primeiro atualiza a lista local de repositórios disponíveis e, em seguida, baixa e instala automaticamente os utilitários de rede clássicos (```ifconfig```, ```netstat```, ```route```) e o rastreador de rotas de pacotes (```traceroute```). No projeto, isso é essencial porque o Ubuntu Server moderno não traz essas ferramentas pré-instaladas, e o script oficial de validação exige esses pacotes para diagnosticar interfaces e mapear caminhos entre as 8 VMs.
 
 ```bash
 # Validação
 ifconfig --version && traceroute --version
 ```
+
+Essa linha encadeia dois comandos de consulta de versão ligados pelo operador lógico ```&&```, que só executa o segundo comando se o primeiro funcionar sem erros. Eles consultam os binários recém-instalados (```ifconfig``` e ```traceroute```) para imprimir suas versões no terminal e confirmar que estão prontos para uso no sistema. No projeto, isso valida rapidamente a instalação antes de rodar o script oficial, garantindo que não haja falhas nas dependências de rede das máquinas virtuais.
+
 Saída obtida:
 
 ![net-tools traceroute do pc1-vm1](imagens/pc1-vm1-traceroute.png)
