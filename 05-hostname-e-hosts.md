@@ -28,7 +28,7 @@ Esse conjunto reúne comandos de configuração e verificação da identidade de
 
 ## 2. /etc/hosts
 
-Como a rede não tem servidor DNS, a resolução é local. O bloco abaixo (também em [configs/hosts](configs/hosts)) está no `/etc/hosts` das 8 VMs:
+Como a rede não tem servidor DNS, a resolução é local.
 
 ```text
 # Grupo 5 - bsi-26-2 - grupo5.bsi-26-2.maceio.lab
