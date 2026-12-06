@@ -46,10 +46,24 @@ sudo apt update
 sudo apt install -y net-tools traceroute
 ```
 
+```bash
+# Validação
+ifconfig --version && traceroute --version
+```
 Saída obtida:
-<!---->
 
-<!--![Atualização e instalação dos utilitários](imagens/g5-pc1-vm1_apt.png)-->
+![net-tools traceroute do pc1-vm1](imagens/pc1-vm1-treceroute.png)
+*g5-pc1-vm1*
+
+![net-tools traceroute do pc1-vm2](imagens/pc1-vm2-treceroute.png)
+*g5-pc1-vm2*
+
+![net-tools traceroute do pc2-vm1](imagens/pc2-vm1-treceroute.png)
+*g5-pc2-vm1*
+
+![net-tools traceroute do pc2-vm2](imagens/pc2-vm2-treceroute.png)
+*g5-pc2-vm2*
+
 
 ## 5. Script de validação
 
