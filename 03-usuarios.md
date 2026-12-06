@@ -35,13 +35,13 @@ Saída obtida:
 ![Usuários do pc1-vm1](imagens/pc1-vm1-usuarios)
 *g5-pc1-vm1*
 
-![Usuários do pc1-vm1](imagens/pc1-vm2-usuarios)
+![Usuários do pc1-vm2](imagens/pc1-vm2-usuarios)
 *g5-pc1-vm2*
 
-![Usuários do pc1-vm1](imagens/pc2-vm1-usuarios)
+![Usuários do pc2-vm1](imagens/pc2-vm1-usuarios)
 *g5-pc2-vm1*
 
-![Usuários do pc1-vm1](imagens/pc2-vm2-usuarios)
+![Usuários do pc2-vm2](imagens/pc2-vm2-usuarios)
 *g5-pc2-vm2*
 
 
