@@ -46,22 +46,19 @@ ip route
 
 Resultado esperado na VM1 do PC1: `192.168.26.81/28` em `enp0s3` e rota `192.168.26.80/28 dev enp0s3`.
 
-Saída obtida em g5-pc1-vm1:
+```bash
+sudo cat /etc/netplan/*.yaml
+```
 
-<!--
-![IP da g5-pc1-vm1](imagens/g5-pc1-vm1_ip_addr.png)
+[IP da g5-pc1-vm1](imagens/g5-pc1-vm1-netplan.png)
+*Saída obtida em g5-pc1-vm1*
 
-![IP da g5-pc1-vm2](imagens/g5-pc1-vm2_ip_addr.png)
+![IP da g5-pc1-vm2](imagens/g5-pc1-vm2-netplan.png)
+*Saída obtida em g5-pc1-vm1*
 
-![IP da g5-pc2-vm1](imagens/g5-pc2-vm1_ip_addr.png)
+![IP da g5-pc2-vm1](imagens/g5-pc2-vm1-netplan.png)
+*Saída obtida em g5-pc1-vm1*
 
-![IP da g5-pc2-vm2](imagens/g5-pc2-vm2_ip_addr.png)
+![IP da g5-pc2-vm2](imagens/g5-pc2-vm2-netplan.png)
+*Saída obtida em g5-pc1-vm1*
 
-![IP da g5-pc3-vm1](imagens/g5-pc3-vm1_ip_addr.png)
-
-![IP da g5-pc3-vm2](imagens/g5-pc3-vm2_ip_addr.png)
-
-![IP da g5-pc4-vm1](imagens/g5-pc4-vm1_ip_addr.png)
-
-![IP da g5-pc4-vm2](imagens/g5-pc4-vm2_ip_addr.png)
--->
