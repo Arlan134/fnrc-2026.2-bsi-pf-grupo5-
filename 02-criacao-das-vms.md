@@ -76,12 +76,12 @@ Saída obtida:
 
 <!---->
 
-## 6. Redução de memória
+<!--## 6. Redução de memória
 
 Com a VM desligada, após a primeira atualização, a RAM foi reduzida de 1536 MB para 512 MB (Configurações → Sistema → Memória Básica).
 
 <!--![RAM reduzida para 512 MB](imagens/g5-pc1-vm1_ram_512.png)-->
 
-## 7. Clonagem
+<!--## 7. Clonagem
 
 <!--<Se alguma VM foi clonada, registre aqui qual foi e que a opção de gerar novos endereços MAC foi marcada. Se não houve clonagem, escreva "Nenhuma VM foi clonada" e apague as linhas de instrução.>-->
