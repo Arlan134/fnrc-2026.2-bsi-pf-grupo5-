@@ -58,4 +58,14 @@ getent hosts g5-pc4-vm2
 
 Saída obtida:
 
-<!--![/etc/hosts da g5-pc1-vm1](imagens/g5-pc1-vm1_etc_hosts.png)-->
+[/etc/hosts da g5-pc1-vm1](imagens/g5-pc1-vm1-hosts.png)
+*g5-pc1-vm1*
+
+[/etc/hosts da g5-pc1-vm1](imagens/g5-pc1-vm2-hosts.png)
+*g5-pc1-vm2*
+
+[/etc/hosts da g5-pc1-vm1](imagens/g5-pc2-vm1-hosts.png)
+*g5-pc2-vm1*
+
+[/etc/hosts da g5-pc1-vm1](imagens/g5-pc2-vm2-hosts.png)
+*g5-pc2-vm2*
