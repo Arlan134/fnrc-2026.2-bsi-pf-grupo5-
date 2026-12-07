@@ -88,6 +88,11 @@ Saída obtida:
 ![net-tools traceroute do pc3-vm2](imagens/pc3-vm2-traceroute.png)
 - *g5-pc3-vm2*
 
+![net-tools traceroute do pc4-vm2](imagens/)
+- *g5-pc4-vm1*
+
+![net-tools traceroute do pc4-vm2](imagens/)
+- *g5-pc4-vm2*
 
 ## 5. Script de validação
 
@@ -97,6 +102,7 @@ ls -l validacao-pf.sh
 ```
 
 Saída obtida:
+
 <!--
 O script foi baixado com `wget` e conferido com `ls -l validacao-pf.sh` (9719 bytes).
 
