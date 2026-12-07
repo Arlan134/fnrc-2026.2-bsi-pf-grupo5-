@@ -46,7 +46,16 @@ Saída obtida:
 
 ![Usuários do pc2-vm2](imagens/pc2-vm2-usuarios.png)
 - *g5-pc2-vm2*
+Comando executado nas VMs do PC3:
 
+bash
+getent passwd sarah.amorim pedro.rocha thiago.luiz arlan.montilares
+
+Ele mostra os 4 usuários, com UID, diretório em /home/<usuário> e shell /bin/bash.
+
+Usuários do pc3-vm1
+
+g5-pc3-vm1 (a g5-pc3-vm2 foi clonada da g5-pc3-vm1 e já veio com os mesmos usuários)
 
 ## 4. VMs onde foi feito
 
@@ -56,7 +65,7 @@ Saída obtida:
 | g5-pc1-vm2 | Sarah Amorim dos Santos | [x] |
 | g5-pc2-vm1 | Pedro Henrique Cavalcante Rocha | [x] |
 | g5-pc2-vm2 | Pedro Henrique Cavalcante Rocha | [x] |
-| g5-pc3-vm1 | Thiago Luiz da Silva | [ ] |
-| g5-pc3-vm2 | Thiago Luiz da Silva | [ ] |
+| g5-pc3-vm1 | Thiago Luiz da Silva | [x] |
+| g5-pc3-vm2 | Thiago Luiz da Silva | [x] |
 | g5-pc4-vm1 | Arlan Montilares de Oliveira Silva | [ ] |
 | g5-pc4-vm2 | Arlan Montilares de Oliveira Silva | [ ] |
