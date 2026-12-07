@@ -92,7 +92,10 @@ ls -l validacao-pf.sh
 
 Saída obtida:
 
-<!---->
+O script foi baixado com `wget` e conferido com `ls -l validacao-pf.sh` (9719 bytes).
+
+![Download do script na pc3-vm1](imagens/pc3-vm1-script.png)
+- *g5-pc3-vm1* (a pc3-vm2 foi clonada da pc3-vm1 e já veio com o script)
 
 <!--## 6. Redução de memória
 
