@@ -13,7 +13,7 @@
 | Pasta da ISO (Windows) | `C:\2026.2\BSI\VM\original` |
 | Pasta das VMs (Windows) | `C:\2026.2\BSI\VM\grupo05` |
 
-PC3 (g5-pc3-vm1 e g5-pc3-vm2, Thiago): 1 CPU, RAM de 1536 MB na instalação e 512 MB depois da instalação, disco de 32 GB (VDI, alocação dinâmica), placa de rede em NAT. Pasta das VMs no Windows: C:\2026.2\BSI\VM\thiagoluiz.
+> **PC3 (g5-pc3-vm1 e g5-pc3-vm2, Thiago):** 1 CPU, RAM de 1536 MB na instalação e 512 MB depois da instalação, disco de 32 GB (VDI, alocação dinâmica), placa de rede em NAT. Pasta das VMs no Windows: `C:\2026.2\BSI\VM\thiagoluiz`.
 
 
 ## 2. VMs do grupo
@@ -42,16 +42,17 @@ Seguindo o Roteiro 01, com estes ajustes:
 
 <!--![Instalador com OpenSSH marcado](imagens/g5-pc1-vm1_instalador_openssh.png)-->
 
-Particionamento (PC3). Foi usado o layout personalizado com LVM, conforme o Roteiro 01:
+**Particionamento (PC3).** Foi usado o layout personalizado com LVM, conforme o Roteiro 01:
 
-Ponto de montagem	Volume	Tamanho	Formato
-/boot	partição	1 GB	ext4
-/	ubuntu-lv (VG ubuntu-vg)	29 GB	ext4
-swap	swap-lv (VG ubuntu-vg)	~2 GB (1,996 GB)	swap
+| Ponto de montagem | Volume | Tamanho | Formato |
+|:--|:--|:--:|:--|
+| `/boot` | partição | 1 GB | ext4 |
+| `/` | `ubuntu-lv` (VG `ubuntu-vg`) | 29 GB | ext4 |
+| swap | `swap-lv` (VG `ubuntu-vg`) | ~2 GB (1,996 GB) | swap |
 
-O instalador também criou uma partição de 1 MB (BIOS grub spacer), necessária para o GRUB.
+O instalador também criou uma partição de 1 MB (*BIOS grub spacer*), necessária para o GRUB.
 
-Particionamento LVM da g5-pc3-vm1
+![Particionamento LVM da g5-pc3-vm1](imagens/pc3-vm1-lvm.png)
 
 ## 4. Atualização e utilitários (ainda em NAT)
 
@@ -103,18 +104,12 @@ ls -l validacao-pf.sh
 
 Saída obtida:
 
-<!--
-O script foi baixado com `wget` e conferido com `ls -l validacao-pf.sh` (9719 bytes).
-
 ![Download do script na pc3-vm1](imagens/pc3-vm1-script.png)
-- *g5-pc3-vm1* (a pc3-vm2 foi clonada da pc3-vm1 e já veio com o script)
--->
-<!--## 6. Redução de memória
+- *g5-pc3-vm1* (a g5-pc3-vm2 foi clonada da g5-pc3-vm1 e já veio com o script)
 
-Com a VM desligada, após a primeira atualização, a RAM foi reduzida de 1536 MB para 512 MB (Configurações → Sistema → Memória Básica).
+## 6. Redução de memória
 
-<!--![RAM reduzida para 512 MB](imagens/g5-pc1-vm1_ram_512.png)-->
-<!--Com a VM desligada, após a primeira atualização, a RAM foi reduzida de 1536 MB para 512 MB (Configurações → Sistema → Placa-Mãe → Memória Base).
+Com a VM desligada, após a primeira atualização, a RAM foi reduzida de 1536 MB para 512 MB (Configurações → Sistema → Placa-Mãe → Memória Base).
 
 ### PC3 (g5-pc3-vm1)
 
@@ -139,10 +134,8 @@ Resultado: o `initrd` caiu de 109 MB para cerca de 30 MB e a VM passou a iniciar
 
 ![RAM reduzida para 512 MB (free -h)](imagens/pc3-vm1-ram-512.png)
 
-<!--## 7. Clonagem
+## 7. Clonagem
 
-<!--<Se alguma VM foi clonada, registre aqui qual foi e que a opção de gerar novos endereços MAC foi marcada. Se não houve clonagem, escreva "Nenhuma VM foi clonada" e apague as linhas de instrução.>-->
-<!--
 ### PC3
 
 A **g5-pc3-vm2** foi criada por clonagem da g5-pc3-vm1 (clone vinculado), com a opção **Gerar novos endereços MAC para todas as placas de rede**.
@@ -167,4 +160,3 @@ Conferência: o `hostname` e o `/etc/machine-id` são diferentes nas duas VMs.
 
 ![hostname e machine-id da pc3-vm2](imagens/pc3-vm2-machine-id.png)
 - *g5-pc3-vm2*
--->
