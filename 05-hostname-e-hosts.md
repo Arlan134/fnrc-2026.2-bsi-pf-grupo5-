@@ -63,11 +63,23 @@ Saída obtida:
 ![/etc/hosts da g5-pc1-vm1](imagens/pc1-vm1-hosts.png)
 - *g5-pc1-vm1*
 
-![/etc/hosts da g5-pc1-vm1](imagens/pc1-vm2-hosts.png)
+![/etc/hosts da g5-pc1-vm2](imagens/pc1-vm2-hosts.png)
 - *g5-pc1-vm2*
 
-![/etc/hosts da g5-pc1-vm1](imagens/pc2-vm1-hosts.png)
+![/etc/hosts da g5-pc2-vm1](imagens/pc2-vm1-hosts.png)
 - *g5-pc2-vm1*
 
-![/etc/hosts da g5-pc1-vm1](imagens/pc2-vm2-hosts.png)
+![/etc/hosts da g5-pc2-vm2](imagens/pc2-vm2-hosts.png)
 - *g5-pc2-vm2*
+
+![/etc/hosts da g5-pc3-vm1](imagens/)
+- *g5-pc3-vm1*
+
+![/etc/hosts da g5-pc3-vm2](imagens/)
+- *g5-pc3-vm2*
+
+![/etc/hosts da g5-pc4-vm1](imagens/)
+- *g5-pc4-vm1*
+
+![/etc/hosts da g5-pc4-vm2](imagens/)
+- *g5-pc4-vm2*
