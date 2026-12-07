@@ -82,6 +82,12 @@ Saída obtida:
 ![net-tools traceroute do pc2-vm2](imagens/pc2-vm2-traceroute.png)
 - *g5-pc2-vm2*
 
+![net-tools traceroute do pc3-vm1](imagens/pc3-vm1-traceroute.png)
+- *g5-pc3-vm1*
+
+![net-tools traceroute do pc3-vm2](imagens/pc3-vm2-traceroute.png)
+- *g5-pc3-vm2*
+
 
 ## 5. Script de validação
 
