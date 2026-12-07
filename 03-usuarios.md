@@ -46,11 +46,18 @@ Saída obtida:
 
 ![Usuários do pc2-vm2](imagens/pc2-vm2-usuarios.png)
 - *g5-pc2-vm2*
+
 ![Usuários do pc3-vm1](imagens/pc3-vm1-usuarios.png)
 - *g5-pc3-vm1*
 
 ![Usuários do pc3-vm2](imagens/pc3-vm2-usuarios.png)
-- *g5-pc3-vm2 (clonada da g5-pc3-vm1, já veio com os mesmos usuários)*
+- *g5-pc3-vm2*
+
+![Usuários do pc4-vm2](imagens/)
+- *g5-pc4-vm1*
+
+![Usuários do pc4-vm2](imagens/)
+- *g5-pc4-vm2*
 
 ## 4. VMs onde foi feito
 
