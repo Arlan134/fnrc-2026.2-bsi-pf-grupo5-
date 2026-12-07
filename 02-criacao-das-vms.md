@@ -13,6 +13,9 @@
 | Pasta da ISO (Windows) | `C:\2026.2\BSI\VM\original` |
 | Pasta das VMs (Windows) | `C:\2026.2\BSI\VM\grupo05` |
 
+PC3 (g5-pc3-vm1 e g5-pc3-vm2, Thiago): 1 CPU, RAM de 1536 MB na instalação e 512 MB depois da instalação, disco de 32 GB (VDI, alocação dinâmica), placa de rede em NAT. Pasta das VMs no Windows: C:\2026.2\BSI\VM\thiagoluiz.
+
+
 ## 2. VMs do grupo
 
 | PC | VM no VirtualBox / hostname | Criada por |
@@ -38,6 +41,17 @@ Seguindo o Roteiro 01, com estes ajustes:
 <!--![Configuração da VM no VirtualBox](imagens/g5-pc1-vm1_virtualbox_config.png)-->
 
 <!--![Instalador com OpenSSH marcado](imagens/g5-pc1-vm1_instalador_openssh.png)-->
+
+Particionamento (PC3). Foi usado o layout personalizado com LVM, conforme o Roteiro 01:
+
+Ponto de montagem	Volume	Tamanho	Formato
+/boot	partição	1 GB	ext4
+/	ubuntu-lv (VG ubuntu-vg)	29 GB	ext4
+swap	swap-lv (VG ubuntu-vg)	~2 GB (1,996 GB)	swap
+
+O instalador também criou uma partição de 1 MB (BIOS grub spacer), necessária para o GRUB.
+
+Particionamento LVM da g5-pc3-vm1
 
 ## 4. Atualização e utilitários (ainda em NAT)
 
