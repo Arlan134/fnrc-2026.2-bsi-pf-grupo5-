@@ -108,7 +108,56 @@ O script foi baixado com `wget` e conferido com `ls -l validacao-pf.sh` (9719 by
 Com a VM desligada, após a primeira atualização, a RAM foi reduzida de 1536 MB para 512 MB (Configurações → Sistema → Memória Básica).
 
 <!--![RAM reduzida para 512 MB](imagens/g5-pc1-vm1_ram_512.png)-->
+Com a VM desligada, após a primeira atualização, a RAM foi reduzida de 1536 MB para 512 MB (Configurações → Sistema → Placa-Mãe → Memória Base).
+
+### PC3 (g5-pc3-vm1)
+
+**Problema encontrado.** Ao ligar a g5-pc3-vm1 com 512 MB, o sistema entrou em *kernel panic* (`System is deadlocked on memory`) durante a descompactação do initramfs. O `initrd` de 109 MB, com o `linux-firmware` e todos os drivers, não cabia na RAM.
+
+![Kernel panic com 512 MB](imagens/pc3-vm1-kernel-panic.png)
+
+**Solução.** Com a RAM de volta em 1536 MB, foram removidos o firmware e o microcódigo, que não têm uso em uma VM, e o initramfs foi regerado só com os módulos necessários (`MODULES=dep`):
+
+```bash
+sudo apt-mark manual linux-image-$(uname -r) linux-modules-$(uname -r)
+sudo apt purge linux-generic linux-image-generic linux-headers-generic 'linux-firmware*'
+sudo apt autoremove --purge -y
+sudo nano /etc/initramfs-tools/initramfs.conf   # MODULES=most  ->  MODULES=dep
+sudo update-initramfs -u -k $(uname -r)
+ls -lh /boot/initrd.img-*
+```
+
+![Remoção do linux-firmware](imagens/pc3-vm1-firmware-removido.png)
+
+Resultado: o `initrd` caiu de 109 MB para cerca de 30 MB e a VM passou a iniciar com 512 MB.
+
+![RAM reduzida para 512 MB (free -h)](imagens/pc3-vm1-ram-512.png)
 
 <!--## 7. Clonagem
 
 <!--<Se alguma VM foi clonada, registre aqui qual foi e que a opção de gerar novos endereços MAC foi marcada. Se não houve clonagem, escreva "Nenhuma VM foi clonada" e apague as linhas de instrução.>-->
+
+### PC3
+
+A **g5-pc3-vm2** foi criada por clonagem da g5-pc3-vm1 (clone vinculado), com a opção **Gerar novos endereços MAC para todas as placas de rede**.
+
+![VirtualBox com a g5-pc3-vm1 e o clone g5-pc3-vm2](imagens/pc3-vm2-clonagem.png)
+
+Depois de ligar o clone, foi dada identidade própria a ele:
+
+```bash
+sudo hostnamectl set-hostname g5-pc3-vm2
+sudo rm /etc/machine-id /var/lib/dbus/machine-id
+sudo systemd-machine-id-setup
+sudo rm /etc/ssh/ssh_host_*
+sudo dpkg-reconfigure openssh-server
+sudo reboot
+```
+
+Conferência: o `hostname` e o `/etc/machine-id` são diferentes nas duas VMs.
+
+![hostname e machine-id da pc3-vm1](imagens/pc3-vm1-machine-id.png)
+- *g5-pc3-vm1*
+
+![hostname e machine-id da pc3-vm2](imagens/pc3-vm2-machine-id.png)
+- *g5-pc3-vm2*
