@@ -1,4 +1,4 @@
-# Projeto Final — Fundamentos de Redes de Computadores (BSI 2026.02)
+# Projeto Final de Rede Virtualizada — Fundamentos de Redes de Computadores (BSI 2026.02)
 
 ## Grupo 5 — Rede virtualizada com 8 VMs
 
