@@ -46,16 +46,11 @@ Saída obtida:
 
 ![Usuários do pc2-vm2](imagens/pc2-vm2-usuarios.png)
 - *g5-pc2-vm2*
-Comando executado nas VMs do PC3:
+![Usuários do pc3-vm1](imagens/pc3-vm1-usuarios.png)
+- *g5-pc3-vm1*
 
-bash
-getent passwd sarah.amorim pedro.rocha thiago.luiz arlan.montilares
-
-Ele mostra os 4 usuários, com UID, diretório em /home/<usuário> e shell /bin/bash.
-
-Usuários do pc3-vm1
-
-g5-pc3-vm1 (a g5-pc3-vm2 foi clonada da g5-pc3-vm1 e já veio com os mesmos usuários)
+![Usuários do pc3-vm2](imagens/pc3-vm2-usuarios.png)
+- *g5-pc3-vm2 (clonada da g5-pc3-vm1, já veio com os mesmos usuários)*
 
 ## 4. VMs onde foi feito
 
