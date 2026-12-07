@@ -97,18 +97,18 @@ ls -l validacao-pf.sh
 ```
 
 Saída obtida:
-
+<!--
 O script foi baixado com `wget` e conferido com `ls -l validacao-pf.sh` (9719 bytes).
 
 ![Download do script na pc3-vm1](imagens/pc3-vm1-script.png)
 - *g5-pc3-vm1* (a pc3-vm2 foi clonada da pc3-vm1 e já veio com o script)
-
+-->
 <!--## 6. Redução de memória
 
 Com a VM desligada, após a primeira atualização, a RAM foi reduzida de 1536 MB para 512 MB (Configurações → Sistema → Memória Básica).
 
 <!--![RAM reduzida para 512 MB](imagens/g5-pc1-vm1_ram_512.png)-->
-Com a VM desligada, após a primeira atualização, a RAM foi reduzida de 1536 MB para 512 MB (Configurações → Sistema → Placa-Mãe → Memória Base).
+<!--Com a VM desligada, após a primeira atualização, a RAM foi reduzida de 1536 MB para 512 MB (Configurações → Sistema → Placa-Mãe → Memória Base).
 
 ### PC3 (g5-pc3-vm1)
 
@@ -136,7 +136,7 @@ Resultado: o `initrd` caiu de 109 MB para cerca de 30 MB e a VM passou a iniciar
 <!--## 7. Clonagem
 
 <!--<Se alguma VM foi clonada, registre aqui qual foi e que a opção de gerar novos endereços MAC foi marcada. Se não houve clonagem, escreva "Nenhuma VM foi clonada" e apague as linhas de instrução.>-->
-
+<!--
 ### PC3
 
 A **g5-pc3-vm2** foi criada por clonagem da g5-pc3-vm1 (clone vinculado), com a opção **Gerar novos endereços MAC para todas as placas de rede**.
@@ -161,3 +161,4 @@ Conferência: o `hostname` e o `/etc/machine-id` são diferentes nas duas VMs.
 
 ![hostname e machine-id da pc3-vm2](imagens/pc3-vm2-machine-id.png)
 - *g5-pc3-vm2*
+-->
