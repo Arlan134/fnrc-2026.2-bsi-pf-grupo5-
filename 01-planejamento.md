@@ -33,10 +33,7 @@ O Grupo X usa a sub-rede `192.168.26.(16 × X)/28`. Para X = 5: 16 × 5 = 80.
 | Último endereço útil | 192.168.26.94 |
 | Broadcast | 192.168.26.95 |
 | Total de endereços | 16 (2⁴, pois 32 − 28 = 4 bits de host) |
-| Endereços úteis | 14 (16 − rede − broadcast) |
-| Usados pelas VMs | 8 (.81 a .88) |
-| Livres | 6 (.89 a .94) |
-| Gateway | Não há (rede isolada) |
+
 
 ## 3. Domínio e nomes
 
