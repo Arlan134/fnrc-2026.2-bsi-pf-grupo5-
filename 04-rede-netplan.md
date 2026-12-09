@@ -72,7 +72,7 @@ O comando ```sudo cat /etc/netplan/*.yaml``` combina o utilitário de leitura de
 - *Saída obtida em g5-pc3-vm2*
 
 
-![IP da g5-pc4-vm1](imagens/)
+![IP da g5-pc4-vm1](imagens/pc4-vm1_P08-ip-estatico.png)
 - *Saída obtida em g5-pc4-vm1*
 
 ![IP da g5-pc4-vm2](imagens/)
