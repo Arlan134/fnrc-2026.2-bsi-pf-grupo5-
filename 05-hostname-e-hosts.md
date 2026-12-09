@@ -78,7 +78,7 @@ Saída obtida:
 ![/etc/hosts da g5-pc3-vm2](imagens/pc3-vm2-hosts.png)
 - *g5-pc3-vm2*
 
-![/etc/hosts da g5-pc4-vm1](imagens/)
+![/etc/hosts da g5-pc4-vm1](imagens/pc4-vm1_P11-hosts.png)
 - *g5-pc4-vm1*
 
 ![/etc/hosts da g5-pc4-vm2](imagens/)
