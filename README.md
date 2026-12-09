@@ -36,7 +36,7 @@ Rede /28 com 8 máquinas virtuais Ubuntu Server distribuídas em 4 PCs do labora
 
 ### Arquivos de apoio
 
-- [configs/hosts](configs/hosts.txt): bloco do `/etc/hosts` usado nas 8 VMs
+- [configs/hosts](configs/hosts.text): bloco do `/etc/hosts` usado nas 8 VMs
 - [configs/netplan/](configs/netplan/): arquivo Netplan de cada VM
 - [validacao/](validacao/): saída do script de validação em cada VM
 - [imagens/](imagens/): capturas de tela de evidência
