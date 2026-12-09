@@ -54,10 +54,8 @@ Saída obtida:
 - *g5-pc3-vm2*
 
 ![Usuários do pc4-vm1](imagens/pc4-vm1_P05-usuarios.png)
-- *g5-pc4-vm1*
+- *g5-pc4-vm1 e g5-pc4-vm2* (As VMs do pc4 são clones, então têm as mesmas configurações de usuários)
 
-![Usuários do pc4-vm2](imagens/)
-- *g5-pc4-vm2*
 
 ## 4. VMs onde foi feito
 
