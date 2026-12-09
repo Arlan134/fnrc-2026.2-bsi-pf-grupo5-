@@ -102,7 +102,13 @@ wget https://raw.githubusercontent.com/alaelson/fnrc_bsi_2026.2/main/projeto-fin
 ls -l validacao-pf.sh
 ```
 
+Durante a prática no laboratório, todas as VMs passaram na validação. 
+
 Saída obtida:
+
+![Validação 1](imagens/pc1-vm1.png)
+![Validação 2](imagens/pc1-vm2.png)
+![Validação 3](imagens/pc2-vm2.png)
 
 ## 6. Redução de memória
 
