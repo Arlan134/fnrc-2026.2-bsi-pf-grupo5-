@@ -81,5 +81,5 @@ Saída obtida:
 ![/etc/hosts da g5-pc4-vm1](imagens/pc4-vm1_P11-hosts.png)
 - *g5-pc4-vm1*
 
-![/etc/hosts da g5-pc4-vm2](imagens/pc4-vm2_P09-hostname.png)
+![/etc/hosts da g5-pc4-vm2](imagens/pc4-vm2_P11-hosts.png)
 - *g5-pc4-vm2*
