@@ -106,6 +106,7 @@ Saída obtida:
 ![Validação 1](imagens/pc1-vm1.png)
 ![Validação 2](imagens/pc1-vm2.png)
 ![Validação 3](imagens/pc2-vm2.png)
+![Validação 4](imagens/validacao-pc4-vm2.jpg)
 
 ## 6. Redução de memória
 
