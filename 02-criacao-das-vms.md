@@ -89,7 +89,7 @@ Saída obtida:
 ![net-tools traceroute do pc3-vm2](imagens/pc3-vm2-traceroute.png)
 - *g5-pc3-vm2*
 
-![net-tools traceroute do pc4-vm2](imagens/)
+![net-tools traceroute do pc4-vm2](imagens/pc4-vm1_P03-utilitarios.png)
 - *g5-pc4-vm1*
 
 ![net-tools traceroute do pc4-vm2](imagens/)
