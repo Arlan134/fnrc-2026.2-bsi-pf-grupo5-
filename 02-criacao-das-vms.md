@@ -104,9 +104,6 @@ ls -l validacao-pf.sh
 
 Saída obtida:
 
-![Download do script na pc3-vm1](imagens/pc3-vm1-script.png)
-- *g5-pc3-vm1* (a g5-pc3-vm2 foi clonada da g5-pc3-vm1 e já veio com o script)
-
 ## 6. Redução de memória
 
 Com a VM desligada, após a primeira atualização, a RAM foi reduzida de 1536 MB para 512 MB (Configurações → Sistema → Placa-Mãe → Memória Base).
