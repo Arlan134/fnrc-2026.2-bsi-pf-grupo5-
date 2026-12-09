@@ -69,5 +69,5 @@ Saída obtida:
 | g5-pc2-vm2 | Pedro Henrique Cavalcante Rocha | [x] |
 | g5-pc3-vm1 | Thiago Luiz da Silva | [x] |
 | g5-pc3-vm2 | Thiago Luiz da Silva | [x] |
-| g5-pc4-vm1 | Arlan Montilares de Oliveira Silva | [ ] |
-| g5-pc4-vm2 | Arlan Montilares de Oliveira Silva | [ ] |
+| g5-pc4-vm1 | Arlan Montilares de Oliveira Silva | [x] |
+| g5-pc4-vm2 | Arlan Montilares de Oliveira Silva | [x] |
