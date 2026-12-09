@@ -90,7 +90,7 @@ Saída obtida:
 - *g5-pc3-vm2*
 
 ![net-tools traceroute do pc4-vm2](imagens/pc4-vm1_P03-utilitarios.png)
-- *g5-pc4-vm1 e g5-pc4-vm2* (As VMs do pc4 são cópias, então têm as mesmas configurações de utilitários de rede)
+- *g5-pc4-vm1 e g5-pc4-vm2* (As VMs do pc4 são clones, então têm as mesmas configurações de utilitários de rede)
 
 ## 5. Script de validação
 
