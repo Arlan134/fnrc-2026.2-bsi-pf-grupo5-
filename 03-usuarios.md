@@ -53,7 +53,7 @@ Saída obtida:
 ![Usuários do pc3-vm2](imagens/pc3-vm2-usuarios.png)
 - *g5-pc3-vm2*
 
-![Usuários do pc4-vm2](imagens/)
+![Usuários do pc4-vm1](imagens/pc4-vm1_P05-usuarios.png)
 - *g5-pc4-vm1*
 
 ![Usuários do pc4-vm2](imagens/)
